@@ -1,0 +1,37 @@
+[
+    {
+        "question": "What are the core hours for employees?",
+        "answer": "Our core hours are from 10:00 AM to 3:00 PM in your local time zone. During this time, we expect employees to be available for meetings and collaborative work.",
+        "category": "HR - Working Hours"
+    },
+    {
+        "question": "How do I request Paid Time Off (PTO)?",
+        "answer": "You can request PTO through the Workday portal. Navigate to the 'Absence' application, select 'Request Absence', choose your dates, and submit it for your manager's approval. Please aim to submit requests at least two weeks in advance for planned vacations.",
+        "category": "HR - Benefits"
+    },
+    {
+        "question": "What is the company's remote work policy?",
+        "answer": "We currently operate on a hybrid model. Employees are expected to be in the office at least 2 days a week (Tuesday and Thursday are recommended anchor days) and can work remotely the remaining days. Full remote work requires VP-level approval.",
+        "category": "HR - Remote Work"
+    },
+    {
+        "question": "How can I get IT support?",
+        "answer": "You can access IT support by submitting a ticket through the Jira Service Desk portal under 'IT Helpdesk'. For urgent issues, such as being locked out of your account, you can call the IT toll-free line at 1-800-555-0199.",
+        "category": "IT - Support"
+    },
+    {
+        "question": "How do I reset my SSO password?",
+        "answer": "To reset your SSO password, go to the login portal and click 'Forgot Password'. You will receive an SMS with a one-time code to authenticate, after which you can set a new 16-character password.",
+        "category": "IT - Security"
+    },
+    {
+        "question": "What is the Wi-Fi password for the main office?",
+        "answer": "Our corporate Wi-Fi is 'Company_Secure'. You do not need a shared password; instead, log in using your individual SSO credentials when prompted by the network.",
+        "category": "IT - Network"
+    },
+    {
+        "question": "What is the policy for claiming business expenses?",
+        "answer": "Business expenses should be submitted via Expensify within 30 days of the transaction. All expenses over $25 require an itemized receipt. Meals during travel are capped at $75 per day.",
+        "category": "Finance - Expenses"
+    }
+]
